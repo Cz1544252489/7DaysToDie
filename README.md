@@ -361,6 +361,26 @@ giveselfxp 500  \\ 加经验
 </details>
 
 <details>
+  <summary>抗寒衣物</summary>
+
+|         item name             |     物品      |
+| ----------------------------  | ------------ |
+| clothingHeadT1                |  1级头部衣物  |
+| clothingOutfitT1              |  1级身体衣物  |
+| clothingHandsT1               |  1级手部衣物  |
+| clothingFeetT1                |  1级脚部衣物  |
+| clothingHeadT2                |  2级头部衣物  |
+| clothingOutfitT2              |  2级身体衣物  |
+| clothingHandsT2               |  2级手部衣物  |
+| clothingFeetT2                |  2级脚部衣物  |
+| clothingHeadT3                |  3级头部衣物  |
+| clothingOutfitT3              |  3级身体衣物  |
+| clothingHandsT3               |  3级手部衣物  |
+| clothingFeetT3                |  3级脚部衣物  |
+
+</details>
+
+<details>
   <summary>环境生存装备</summary>
 
 |         item name             |     物品      |
